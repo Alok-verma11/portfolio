@@ -93,22 +93,17 @@ const Navbar = () => {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: '100vh' }}
-            exit={{ opacity: 0, height: 0 }}
-            className="md:hidden fixed top-0 left-0 w-full h-screen glass flex flex-col items-center justify-center gap-8 z-30"
+            initial={{ opacity: 0, y: '-100%' }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: '-100%' }}
+            transition={{ duration: 0.3, ease: 'easeInOut' }}
+            className="md:hidden fixed top-0 left-0 w-full h-screen bg-background/98 backdrop-blur-xl flex flex-col items-center justify-center gap-8 z-30"
           >
-            <button
-              className="absolute top-6 right-6 text-text text-3xl"
-              onClick={() => setIsOpen(false)}
-            >
-              <FiX />
-            </button>
             {navLinks.map((link) => (
               <button
                 key={link.id}
                 onClick={() => handleNavClick(link.id)}
-                className={`text-xl font-medium transition-colors hover:text-primary ${
+                className={`text-2xl font-semibold tracking-wide transition-colors hover:text-primary ${
                   activeSection === link.id ? 'text-primary' : 'text-text/80'
                 }`}
               >

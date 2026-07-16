@@ -6,7 +6,7 @@ import { fadeIn, staggerContainer } from '../animations/variants';
 const Skills = () => {
   const { frontend, backend, tools, other } = portfolioData.skills;
 
-  const SkillCategory = ({ title, skills, delay }) => (
+  const SkillCategory = ({ title, skills, delay, progress = '85%' }) => (
     <motion.div 
       variants={fadeIn("up", "tween", delay, 0.5)}
       className="glass p-6 rounded-2xl"
@@ -22,7 +22,7 @@ const Skills = () => {
              <div className="w-full h-1.5 bg-background rounded-full overflow-hidden">
                 <motion.div 
                   initial={{ width: 0 }}
-                  whileInView={{ width: '85%' }}
+                  whileInView={{ width: progress }}
                   viewport={{ once: true }}
                   transition={{ duration: 1, delay: delay + (index * 0.1) }}
                   className="h-full bg-gradient-to-r from-primary to-accent rounded-full"
@@ -51,10 +51,10 @@ const Skills = () => {
           </motion.div>
 
           <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <SkillCategory title="Frontend" skills={frontend} delay={0.2} />
-            <SkillCategory title="Backend" skills={backend} delay={0.3} />
-            <SkillCategory title="Tools" skills={tools} delay={0.4} />
-            <SkillCategory title="Other" skills={other} delay={0.5} />
+            <SkillCategory title="Frontend" skills={frontend} delay={0.2} progress="90%" />
+            <SkillCategory title="Backend" skills={backend} delay={0.3} progress="55%" />
+            <SkillCategory title="Tools" skills={tools} delay={0.4} progress="80%" />
+            <SkillCategory title="Other" skills={other} delay={0.5} progress="75%" />
           </div>
         </motion.div>
       </div>

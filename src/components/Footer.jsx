@@ -40,7 +40,7 @@ const Footer = () => {
           <p className="text-text/50 text-sm">
             &copy; {new Date().getFullYear()} Designed & Developed by Alok Verma
           </p>
-          <button 
+          <button
             onClick={scrollToTop}
             className="w-10 h-10 rounded-full bg-primary/20 text-primary flex items-center justify-center hover:bg-primary hover:text-white transition-colors"
             aria-label="Scroll to top"

@@ -50,7 +50,7 @@ export const portfolioData = {
       description: "A React application for editing and analyzing text.",
       features: ["Uppercase", "Lowercase", "Remove Extra Spaces", "Word Count", "Character Count", "Reading Time"],
       techStack: ["React", "Tailwind CSS"],
-      liveDemo: "#",
+      liveDemo: "https://textutils-one-roan.vercel.app/",
       github: "#",
       image: "https://placehold.co/600x400/1e293b/3b82f6?text=Text+Utility"
     },
@@ -62,6 +62,24 @@ export const portfolioData = {
       liveDemo: "#",
       github: "#",
       image: "https://placehold.co/600x400/1e293b/10b981?text=Hotel+Management"
+    },
+    {
+      title: "My Dairy App",
+      description: "A modern web application usefull for personal milk dairy business!",
+      features: ["Responsive UI", "Modern Design", "Data Management"],
+      techStack: ["React", "Tailwind CSS", "JavaScript"],
+      liveDemo: "https://my-dairy-topaz.vercel.app/",
+      github: "#",
+      image: "https://placehold.co/600x400/1e293b/ec4899?text=My+Dairy"
+    },
+    {
+      title: "Calculator App",
+      description: "A simple and responsive calculator application.",
+      features: ["Basic Arithmetic", "Responsive Design", "Interactive UI"],
+      techStack: ["React", "JavaScript", "CSS"],
+      liveDemo: "https://calculater-chi-wheat.vercel.app/",
+      github: "#",
+      image: "https://placehold.co/600x400/1e293b/3b82f6?text=Calculator"
     }
   ],
   education: [
@@ -96,7 +114,7 @@ export const portfolioData = {
     "React Specialist"
   ],
   statistics: {
-    projects: "3+",
+    projects: "6+",
     technologies: "10+",
     internships: "1",
     learning: "MERN Stack"
@@ -106,10 +124,10 @@ export const portfolioData = {
     phone: "8305337722",
     location: "Indore, Madhya Pradesh",
     socials: {
-      github: "#",
-      linkedin: "#",
+      github: "https://github.com/Alok-Verma11",
+      linkedin: "https://www.linkedin.com/in/alok-verma-bb0601362",
       twitter: "#",
-      instagram: "#"
+      instagram: "https://www.instagram.com/rishi.verma11?igsh=M3VnMWc0ZXptZjJh"
     }
   }
 };
