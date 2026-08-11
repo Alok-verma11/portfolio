@@ -53,7 +53,7 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
-        <a href="#" onClick={(e) => { e.preventDefault(); handleNavClick('home'); }} className="text-2xl font-bold text-text font-sora tracking-wide">
+        <a href="#home" onClick={(e) => { e.preventDefault(); handleNavClick('home'); }} className="text-2xl font-bold text-text font-sora tracking-wide">
           <span className="text-primary">A</span>lok<span className="text-primary">.</span>
         </a>
 
