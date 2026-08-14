@@ -89,6 +89,15 @@ export const portfolioData = {
       liveDemo: "https://portfolio-wine-gamma-19.vercel.app/",
       github: "#",
       image: "https://placehold.co/600x400/1e293b/a855f7?text=Portfolio+v2"
+    },
+    {
+      title: "NewsMonkey",
+      description: "A news app which can be used to grab quick daily news bites covering weather, politics, sports and more.",
+      features: ["News Aggregation", "Responsive UI", "Daily Updates"],
+      techStack: ["React", "Bootstrap", "JavaScript"],
+      liveDemo: "https://news-app-five-swart.vercel.app/",
+      github: "#",
+      image: "https://placehold.co/600x400/1e293b/f59e0b?text=NewsMonkey"
     }
   ],
   education: [
