@@ -80,6 +80,15 @@ export const portfolioData = {
       liveDemo: "https://calculater-chi-wheat.vercel.app/",
       github: "#",
       image: "https://placehold.co/600x400/1e293b/3b82f6?text=Calculator"
+    },
+    {
+      title: "Personal Portfolio v2",
+      description: "Another personal portfolio project showcasing my skills and web development projects.",
+      features: ["Responsive UI", "Modern Design", "Project Showcase"],
+      techStack: ["React", "Tailwind CSS", "JavaScript"],
+      liveDemo: "https://portfolio-wine-gamma-19.vercel.app/",
+      github: "#",
+      image: "https://placehold.co/600x400/1e293b/a855f7?text=Portfolio+v2"
     }
   ],
   education: [
